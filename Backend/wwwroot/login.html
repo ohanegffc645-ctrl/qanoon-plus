@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تسجيل الدخول - قانون بلس</title>
+    <link rel="stylesheet" href="/css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body class="auth-page">
+    <header class="navbar">
+        <div class="container">
+            <div class="logo">
+                <a href="/"><h1>قانون <span>بلس</span></h1></a>
+            </div>
+            <nav class="nav-links">
+                <a href="/" data-i18n="nav_home">الرئيسية</a>
+                <a href="/about.html" data-i18n="nav_about">من نحن</a>
+                <a href="/contact.html" data-i18n="nav_contact">تواصل معنا</a>
+            </nav>
+            <div class="auth-buttons">
+                <button id="langSwitcher" class="btn-lang">EN</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="auth-container">
+        <div class="auth-box">
+            <h2 data-i18n="login_title">تسجيل الدخول</h2>
+            <p>مرحباً بك مجدداً في نظام إدارة قانون بلس.</p>
+            
+            <form id="loginForm" class="auth-form">
+                <!-- Step 1: Login Credentials -->
+                <div id="loginStep1">
+                    <div class="form-group">
+                        <label for="username">اسم المستخدم</label>
+                        <input type="text" id="username" name="username" required placeholder="أدخل اسم المستخدم">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="password">كلمة المرور</label>
+                        <input type="password" id="password" name="password" required placeholder="أدخل كلمة المرور">
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block" data-i18n="login_btn">دخول</button>
+                </div>
+
+                <!-- Step 2: 2FA Verification -->
+                <div id="loginStep2" style="display: none;">
+                    <div class="form-group">
+                        <label for="twoFactorCode">كود التحقق (OTP)</label>
+                        <input type="text" id="twoFactorCode" placeholder="أدخل الكود المكون من 6 أرقام">
+                        <small style="color: var(--text-secondary); display: block; margin-top: 5px;">تم إرسال كود التحقق إلى رقم جوالك المسجل.</small>
+                    </div>
+                    <button type="button" id="verify2faBtn" class="btn btn-primary btn-block">تحقق ودخول</button>
+                    <button type="button" id="backToLogin" class="btn btn-link" style="width: 100%; margin-top: 10px; color: var(--text-secondary);">العودة للخلف</button>
+                </div>
+
+                <div id="errorMessage" class="error-message" style="display: none;"></div>
+
+                <div id="registerLink" style="margin-top: 1.5rem; text-align: center;">
+                    <span style="color: var(--text-secondary);">ليس لديك حساب؟ </span>
+                    <a href="/register.html" style="color: var(--primary-color);" data-i18n="nav_register">إنشاء حساب جديد</a>
+                </div>
+            </form>
+        </div>
+    </main>
+    <script src="/js/lang.js"></script>
+
+    <script src="/js/login.js"></script>
+</body>
+</html>

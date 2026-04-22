@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>إنشاء حساب جديد - قانون بلس</title>
+    <link rel="stylesheet" href="/css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body class="auth-page">
+    <header class="navbar">
+        <div class="container">
+            <div class="logo">
+                <a href="/"><h1>قانون <span>بلس</span></h1></a>
+            </div>
+            <nav class="nav-links">
+                <a href="/" data-i18n="nav_home">الرئيسية</a>
+                <a href="/about.html" data-i18n="nav_about">من نحن</a>
+                <a href="/contact.html" data-i18n="nav_contact">تواصل معنا</a>
+            </nav>
+            <div class="auth-buttons">
+                <button id="langSwitcher" class="btn-lang">EN</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="auth-container">
+        <div class="auth-box">
+            <h2 data-i18n="register_title">إنشاء حساب جديد</h2>
+            <p>انضم إلينا لمتابعة خدماتك ومقالاتك المفضلة.</p>
+            
+            <form id="registerForm" class="auth-form">
+                <div class="form-group">
+                    <label for="username">اسم المستخدم</label>
+                    <input type="text" id="username" name="username" required placeholder="اختر اسم مستخدم">
+                </div>
+
+                <div class="form-group">
+                    <label for="phoneNumber">رقم الجوال (للمصادقة الثنائية)</label>
+                    <input type="tel" id="phoneNumber" name="phoneNumber" required placeholder="أدخل رقم جوالك (مثال: +201012345678)">
+                </div>
+                
+                <div class="form-group">
+                    <label for="password">كلمة المرور</label>
+                    <input type="password" id="password" name="password" required placeholder="اختر كلمة مرور قوية">
+                </div>
+                
+                <div class="form-group">
+                    <label for="confirmPassword">تأكيد كلمة المرور</label>
+                    <input type="password" id="confirmPassword" name="confirmPassword" required placeholder="أعد كتابة كلمة المرور">
+                </div>
+
+                <div id="errorMessage" class="error-message" style="display: none;"></div>
+                <div id="successMessage" class="error-message" style="display: none; background-color: rgba(40, 167, 69, 0.1); color: #28a745; border-color: rgba(40, 167, 69, 0.3);"></div>
+
+                <button type="submit" class="btn btn-primary btn-block" data-i18n="register_btn">إنشاء الحساب</button>
+                
+                <div style="margin-top: 1.5rem; text-align: center;">
+                    <span style="color: var(--text-secondary);">لديك حساب بالفعل؟ </span>
+                    <a href="/login.html" style="color: var(--primary-color);" data-i18n="nav_login">تسجيل الدخول هنا</a>
+                </div>
+            </form>
+        </div>
+    </main>
+    <script src="/js/lang.js"></script>
+
+    <script src="/js/register.js"></script>
+</body>
+</html>

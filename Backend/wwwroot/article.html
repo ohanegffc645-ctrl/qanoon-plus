@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المقال - قانون بلس</title>
+    <link rel="stylesheet" href="/css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container">
+            <div class="logo">
+                <a href="/"><h1>قانون <span>بلس</span></h1></a>
+            </div>
+            <nav class="nav-links">
+                <a href="/" data-i18n="nav_home">الرئيسية</a>
+                <a href="/about.html" data-i18n="nav_about">من نحن</a>
+                <a href="/#services" data-i18n="nav_services">خدماتنا</a>
+                <a href="/contact.html" data-i18n="nav_contact">تواصل معنا</a>
+            </nav>
+            <div class="auth-buttons">
+                <button id="langSwitcher" class="btn-lang">EN</button>
+                <a href="/register.html" class="btn btn-outline" data-i18n="nav_register">إنشاء حساب</a>
+                <a href="/login.html" class="btn btn-primary" data-i18n="nav_login">تسجيل الدخول</a>
+            </div>
+        </div>
+    </header>
+
+    <main style="padding-top: 120px; min-height: 80vh;">
+        <article class="container" id="articleContent">
+            <!-- سيتم تحميل المقال هنا -->
+            <div style="text-align: center; padding: 50px;">
+                <p class="loading-text" data-i18n="loading">جاري تحميل المقال...</p>
+            </div>
+        </article>
+    </main>
+
+    <footer style="margin-top: 4rem;">
+        <div class="container footer-bottom">
+            <p data-i18n="footer_rights">© 2026 قانون بلس - جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+    <script src="/js/lang.js"></script>
+
+    <script src="/js/article.js"></script>
+</body>
+</html>
